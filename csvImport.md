@@ -1,0 +1,23 @@
+# Importing from .csv files
+
+BLUF: It's complicated but possible.
+
+If your inventory is already organized into boxes, I recommend that you import items one box at a time and add the box relation to each newly-imported item before you import another box worth of items. It is also a good idea, if starting with a blank database, to start with Warehouses and Staff, then import boxes with Warehouse IDs added in, then import Items and Keywords, then data sets to associate items with boxes and items with keywords. Lastly, you can associate individual items, boxes, or warehouses with inventory activities (ie you took an inventory on *day, month, year*). Note: the developer of the module we're using to accomplish this magic has something to say about [importing date fields](https://github.com/edcrewe/django-csvimport#datetime--data).
+
+If you have boxes that have numeric designations, you can arrange a box list import file in the order that your boxes are numbered (so that box 2 is in the 2nd row, etc). The database is set up to auto-number the box_id field, but you can game that by giving it your list in order. Verify whether your chosen database engine's auto-increment fields begin at 0 or 1. If 0, you'll need to put something into that first row to line up the numbers correctly.
+
+Export the data with no headers. You'll map those in a minute.
+
+In /admin/, there should be a section marked "CSVIMPORT". Click on "Add" next to "Csv Imports" and you will be shown a form with an attachment button.
+
+1. In the **Model Name** field, enter "inv." followed by the name of the table you're adding to. 
+````
+inv.Items
+````
+2. In the **Field List** box, enter column mappings from your csv file. If a column is a foreign key, enter the name of the table and column it relates to, separated by a pipe (|). If you're reading through all of the instructions before following them, it might be helpful to compose your column mapping string in a text editor for later copy/paste before you delete the sheet's column headers.
+````
+column1=item_name,column2=Staff|staff_id,column3=... 
+````
+3. Attach your csv file.
+4. Click "Save and Continue"
+5. If the import was successful, the log entry (near the bottom) will say so. You can exit the form and view your items in the Items list. You can either manually attach them to their proper box, or you can prepare a new csv with box-linking data now that you know the item_id range for your newly-imported items.
