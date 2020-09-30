@@ -23,3 +23,4 @@ column1=item_name,column2=Staff|staff_id,column3=...
 3. Attach your csv file.
 4. Click "Save and Continue"
 5. If the import was successful, the log entry (near the bottom) will say so. You can exit the form and view your items in the Items list. You can either manually attach them to their proper box, or you can prepare a new csv with box-linking data now that you know the item_id range for your newly-imported items.
+6. Each CSVImport Entity is reusable with the same data arrangement, so if you need to repeatedly add new data to the same table, you can reuse the import entity as long as the columns are identical to what you entered in the column mapping field. All you need to do, from the Import entity you've already set up, is click on the "Choose File" button and select a new import file, and click "Save". You can set up a CSV Import entity for each kind of dataset you might be updating and they'll be there later, ready to be used.
