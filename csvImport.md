@@ -6,6 +6,8 @@ If your inventory is already organized into boxes, I recommend that you import i
 
 If you have boxes that have numeric designations, you can arrange a box list import file in the order that your boxes are numbered (so that box 2 is in the 2nd row, etc). The Boxes table model is set up to auto-number the box_id field, but you can game that by giving it your list in order. Verify whether your chosen database engine's auto-increment fields begin at 0 or 1. If 0, you'll need to put something into that first row to line up the numbers correctly.
 
+_Note: I found that the csvimport module chokes if you try to import a csv file with only one row. _
+
 Export the data with no headers. You'll map those in a minute.
 
 In /admin/, there should be a section marked "CSVIMPORT". Click on "Add" next to "Csv Imports" and you will be shown a form with an attachment button.
