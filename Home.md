@@ -8,6 +8,7 @@ Things which are (or will be) here:
 
 * [[Getting Started|getStarted]]
 * [[Customizing your Copy|customizing]]
+* [[Hints|hints]]
 * [[.csv Importing|csvImport]]
 
 
