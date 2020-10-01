@@ -18,7 +18,6 @@ Regardless of your operating system, you will need the following applications:
 * git (makes obtaining the files easy and allows you to maintain your own copy)
 * Python Modules: (you will be able to automatically install these)
     * Django
-    * django-appconf
     * django-csvimport
 * A compatible database application if you don't intend to use SQLite (the default, and not ideal for large datasets or multiple users)
 * If you plan to use the app without Internet access:
