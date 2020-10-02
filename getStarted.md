@@ -25,7 +25,7 @@ Regardless of your operating system, you will need the following applications:
     * Bootstrap 4 (compiled bundle version)
     * dataTables (compiled bundle including Bootstrap 4 styling, Buttons + all Buttons submodules, and any of the other extensions available that you want)
 * If you plan to use the app with Internet access:
-    * CDN links for jQuery, Bootstrap 4, and dataTables
+    * CDN links for jQuery, Bootstrap 4, and dataTables (which also depends on pdfmake and jszip)
 
 ## Procedure (written for Unix-like environments. Neither the procedure nor the application has been tested natively on Windows at this time)
 
