@@ -37,7 +37,7 @@ $ sudo apt-get install python git
 ````
 $ git clone https://github.com/Cordelya/inventory.git
 ````
-3. Use pip to install Python dependencies (do this from inside the application's folder, where _manage.py_ resides)
+3. Use pip to install Python dependencies (do this from inside the application's folder, where _manage.py_ resides). NOTE: if you are not using a Python environment, you may need to use "pip3" instead of "pip"
 ````
 $ pip install -r requirements.txt
 ````
