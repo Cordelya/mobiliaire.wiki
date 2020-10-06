@@ -10,6 +10,7 @@ Things which are (or will be) here:
 * [[Customizing your Copy|customizing]]
 * [[Hints|hints]]
 * [[.csv Importing|csvImport]]
+* [[Taking Mobiliaire to an Event|portability]]
 
 
 
