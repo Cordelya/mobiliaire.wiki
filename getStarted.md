@@ -3,7 +3,7 @@
 ## Hardware
 
 Because Mobiliaire is built on top of Django (a website framework) that is built on top of Python, it is very flexible in terms of where you can put it. Here is a short, non-exhaustive list of options:
-* A Raspberry Pi 
+* A Raspberry Pi _(psst~ there is a version of this app specifically for RasPi: [Mobiliaire for RasPi](http://github.com/Cordelya/mobiliaire-raspi))_
 * An unused netbook with a recent version of Linux installed on it
 * An older computer with a recent version of Linux installed on it
 * A computer with Windows (Vista or newer) installed
