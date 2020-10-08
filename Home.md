@@ -11,6 +11,7 @@ Things which are (or will be) here:
 * [[Hints|hints]]
 * [[.csv Importing|csvImport]]
 * [[Taking Mobiliaire to an Event|portability]]
+* [[Development Stats|stats]]
 
 
 
