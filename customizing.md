@@ -38,3 +38,14 @@ The Index is the page that loads when you visit the site's root URL (/).
 * You can add both static and dynamic information about your inventory, remove the info cards (the links they point to are duplicated in the header navbar), and add information about the property custodian and app's maintainers. 
 
 You can learn more about using Django's template system to display information from the database at [Django Templates Documentation](https://docs.djangoproject.com/en/3.1/ref/templates/).
+
+## Customize DataTables ##
+
+This app uses [DataTables](datatables.net) to add slick functionality to the tables in "reports" views. You can modify which features appear, and on which tables, by modifying `mobiliaire/static/inv/js/index.js` and the various "reports" HTML templates. 
+
+### Modify index.js ###
+
+* DataTables displays the various tools (export buttons, search box, pagination, info, etc) based on the order and appearance of certain letters in the "dom:" object inside of the DataTables initializer. The application defaults to a single initializer that applies a uniform appearance to all tables, but you can add initializers and associate specific tables with them. 
+* You can change the arrangement of the DOM letters and even wrap them in HTML elements (this app's default DOM ordering has HTML elements).
+* Removing a DOM element's letter will remove the element. You can also explicitly disable elements separately. DOM elements are case sensitive. Elements from extensions have capital letters - B for buttons, P for SearchPanes, Q for SearchBuilder, for example.
+* The default initializer applies the app's default DataTables toolset to any table with the "table" class (reusing Bootstrap 4's "table" class for simplicity). If you wish to break up the styling and tool appearance in a more granular way, you should change the class the default initializer should look for in index.js to something unique and add that class to each table that the initializer should act on. Then, you can create a new initializer (copy and paste may be helpful here), setting a different unique class and customizing that initializer's objects, and adding the new unique class to the tables you want the new initializer to act on.
