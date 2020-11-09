@@ -53,7 +53,7 @@ $ pip install -r requirements.txt
 ````
 $ python manage.py migrate
 $ python manage.py collectstatic
-$ python manage.py makesuperuser
+$ python manage.py createsuperuser
 $ python manage.py runserver
 ````
 If all goes well, and runserver doesn't report any errors, you can visit 127.0.0.1:8000/admin to begin adding your inventory items, and 127.0.0.1:8000 to view the site. 
